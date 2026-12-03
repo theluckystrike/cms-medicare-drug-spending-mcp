@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/cms-medicare-drug-spending-mcp",
+  "title": "CMS Medicare Drug Spending MCP",
+  "description": "Live CMS Medicare Part D drug spending, claims, beneficiaries, and 5-year price trends.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/cms-medicare-drug-spending-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/cms-medicare-drug-spending-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cms-medicare-drug-spending-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
